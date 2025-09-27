@@ -1,0 +1,68 @@
+body {
+    background-color: ivory;
+    font-family: 'Marzaki Text', serif;
+    margin-top: 3rem;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+header > img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 20px 10px; 
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.articles {
+    display: flex;
+    justify-content: space-between;
+}
+
+.articles article {
+    flex: 1;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+footer div:last-child {
+    margin-left: 20px; /* Adjust this value to your liking */
+}
